@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "repo": "STAGE-LIGHTING-MIXJOS",
+  "updated": "2026-12-27",
+  "skins": [
+    {
+      "id": "stage-festival",
+      "type": "stage",
+      "name": "Panggung Festival",
+      "version": "3.0",
+      "author": "MIXJOS",
+      "padMin": 0,
+      "padMax": 0,
+      "path": "skins/stage-festival/",
+      "files": {
+        "lampu.json": {
+          "sha256": "fe73b76f5bb1e08e42796e419c7f6d45bad26050266b45b87c410fcd66aad49b",
+          "size": 124868
+        },
+        "scene-cerah.webp": {
+          "sha256": "113601c406fc43771a85aedeeafc0af3320e3324a57729a760be22ca787184e9",
+          "size": 310790
+        },
+        "scene-malam.webp": {
+          "sha256": "69ccf98ed8e170400ad1fb993ad4d8b574655edc13ecf3cac882c6a4946b1b54",
+          "size": 245486
+        },
+        "scene-sunset.webp": {
+          "sha256": "6083643394d298778b793c4d6c9271cb1e9f670413773c467be5fd31c8c5e2cc",
+          "size": 286126
+        },
+        "stage.json": {
+          "sha256": "6d6e62e1d1e120b26cda0970ef1392cc2d8e275e40204bec5e2ddcdcb572e1b9",
+          "size": 14481
+        }
+      }
+    },
+    {
+      "id": "stage-soundhoreg",
+      "type": "stage",
+      "name": "Sound Horeg SOTOK",
+      "version": "3.0",
+      "author": "MIXJOS",
+      "padMin": 0,
+      "padMax": 0,
+      "path": "skins/stage-soundhoreg/",
+      "files": {
+        "lampu.json": {
+          "sha256": "4134f712c6409619515a867cc534497a43322db1448f87c2336e49e5376a93ae",
+          "size": 157542
+        },
+        "scene-cerah.webp": {
+          "sha256": "386021e147fd78c144c951f5ce0c216aece47ba951dbd5714ab4bb4dfee67f62",
+          "size": 353732
+        },
+        "scene-malam.webp": {
+          "sha256": "ba68a94a303b9d33149c5dc32968891c68ee5eac22b555129a998d73a4d65e47",
+          "size": 319288
+        },
+        "scene-sunset.webp": {
+          "sha256": "2d42fae5f9bcd4b8f83f375ba1d9fd05db64eb9dde17d7c2d67b368418c6bd62",
+          "size": 344794
+        },
+        "stage.json": {
+          "sha256": "62d80a9f317e86810135f7492f77e8edaef91856033dd607f063a3c3f35cbf67",
+          "size": 17064
+        }
+      }
+    }
+  ]
+}
